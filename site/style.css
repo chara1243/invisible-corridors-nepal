@@ -1,0 +1,39 @@
+:root {
+  --paper: #f3f6f1;
+  --ink: #17352a;
+  --river: #1d6f9c;
+  --ghost: #b83a2e;
+  --emerging: #2e8b57;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.1rem/1.6 "Source Sans 3", system-ui, sans-serif;
+}
+header, main, footer {
+  width: min(100% - 2rem, 52rem);
+  margin-inline: auto;
+}
+header { padding-top: 3rem; }
+h1, h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  line-height: 1.15;
+}
+h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); margin: 0 0 .5rem; }
+h2 { margin-top: 3rem; }
+figure { margin: 2rem 0; overflow-x: auto; }
+svg { width: 100%; min-width: 36rem; }
+.route { fill: none; stroke: var(--river); stroke-width: 4; stroke-dasharray: 10 8; }
+.nodes { fill: var(--ink); }
+.labels { fill: var(--ink); font-size: 15px; text-anchor: middle; }
+figcaption, footer { font-size: .95rem; }
+.legend { list-style: none; padding: 0; }
+.legend li { border-left: 1.5rem solid; padding-left: .75rem; margin-bottom: .75rem; }
+.legend .persistent { border-color: var(--river); }
+.legend .ghost { border-color: var(--ghost); }
+.legend .emerging { border-color: var(--emerging); }
+a { color: var(--river); }
+a:focus-visible { outline: 3px solid var(--ghost); outline-offset: 3px; }
+footer { border-top: 1px solid var(--ink); margin-top: 3rem; padding-block: 1.5rem; }
