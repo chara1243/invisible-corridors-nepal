@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.tif
+*.csv
+data/
+.env
