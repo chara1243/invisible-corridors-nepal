@@ -3,13 +3,13 @@
 // Google Earth Engine (JavaScript)
 // NOTE: if these assets are already in your Imports panel, delete this block.
 // ============================================================================
-var Koshiprovince = ee.FeatureCollection('projects/arctic-plasma-486709-s4/assets/Koshiprovince'),
-    mechinagar = ee.FeatureCollection('projects/arctic-plasma-486709-s4/assets/mechinagar'),
-    nepal = ee.FeatureCollection('projects/arctic-plasma-486709-s4/assets/Nepal1'),
-    chure = ee.FeatureCollection('projects/arctic-plasma-486709-s4/assets/ChureNepal'),
+var Koshiprovince = ee.FeatureCollection('projects/aexyhc/assets/Koshiprovince'),
+    mechinagar = ee.FeatureCollection('projects/a4cxceygx4/assets/mechinagar'),
+    nepal = ee.FeatureCollection('projects/arctic-xz6709-s4/assets/Nepal1'),
+    chure = ee.FeatureCollection('projects/arxbha-486709-s4/assets/ChureNepal'),
     MAHANANDA_WLS = ee.Geometry.Point([88.2833, 26.55]),   // VERIFY (see notes)
-    mechiwatershed = ee.FeatureCollection('projects/arctic-plasma-486709-s4/assets/mechi_watershed'),
-    mechiriver = ee.FeatureCollection('projects/arctic-plasma-486709-s4/assets/mechirivers');
+    mechiwatershed = ee.FeatureCollection('projects/arctiz 86709-s4/assets/mechi_watershed'),
+    mechiriver = ee.FeatureCollection('projects/arctzb 86709-s4/assets/mechirivers');
 
 // ---------------------------------------------------------------- SETTINGS
 var YEARS = [1990, 2000, 2010, 2020, 2025];
