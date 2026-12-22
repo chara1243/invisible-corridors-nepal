@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invisible Corridors | Charan Bhattarai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Invisible Corridors</h1>
+    <p>Modelling changes in elephant movement pathways in Nepal’s Eastern Terai, 1990–2025</p>
+    <p>By Charan Bhattarai</p>
+
+    <figure>
+      <svg viewBox="0 0 800 180" role="img" aria-label="Schematic of study waypoints from Koshi Tappu in the west to Mahananda in the east">
+        <path class="route" d="M40 110 C150 100 180 90 220 90 S320 40 360 50 S450 140 500 130 S600 50 640 60 S720 90 760 80"/>
+        <g class="nodes">
+          <circle cx="40" cy="110" r="8"/><circle cx="220" cy="90" r="8"/>
+          <circle cx="360" cy="50" r="8"/><circle cx="500" cy="130" r="8"/>
+          <circle cx="640" cy="60" r="8"/><circle cx="760" cy="80" r="8"/>
+        </g>
+        <g class="labels">
+          <text x="40" y="140">Koshi Tappu</text><text x="220" y="120">Sundar Haraicha</text>
+          <text x="360" y="30">Letang</text><text x="500" y="162">Jhalthal</text>
+          <text x="640" y="40">Bahundangi</text><text x="740" y="112">Mahananda</text>
+        </g>
+      </svg>
+      <figcaption>Schematic only. Not to scale and not a model result.</figcaption>
+    </figure>
+  </header>
+
+  <main>
+    <section>
+      <h2>Why it matters</h2>
+      <p>Elephants move across farms, forests and the India–Nepal border. Knowing where landscape change may redirect them can help target field surveys and conflict prevention.</p>
+    </section>
+
+    <section>
+      <h2>How the model works</h2>
+      <ol>
+        <li>Classify land cover from Landsat imagery.</li>
+        <li>Score how hard each place is to cross.</li>
+        <li>Find low-cost routes between waypoints.</li>
+        <li>Compare routes across years.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Reading the change map</h2>
+      <ul class="legend">
+        <li class="persistent">Persistent: modelled in 1990 and 2025</li>
+        <li class="ghost">Ghost: modelled in 1990 only</li>
+        <li class="emerging">Emerging: modelled in 2025 only</li>
+      </ul>
+      <p>Results are preliminary and have not been validated in the field.</p>
+    </section>
+
+    <section>
+      <h2>Code and data</h2>
+      <p><a href="https://github.com/chara1243/invisible-corridors-nepal">View the repository on GitHub</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Charan Bhattarai</footer>
+</body>
+</html>
